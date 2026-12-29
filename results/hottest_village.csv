@@ -1,0 +1,19 @@
+measure,value
+"hottest village, mean (C), April to October, county average 30 to 31",31.8255
+"hottest village, mean (C), April to October, county average 31 to 32",32.8219
+"hottest village, mean (C), April to October, county average 32 to 33",33.7898
+"hottest village, mean (C), April to October, county average 33 to 34",34.6578
+"hottest village, mean (C), April to October, county average 34 to 35",35.4809
+"hottest village, mean (C), April to October, county average 35 to 36",36.3363
+share of visits on days with a county average of 31 or more,0.8142
+share of visits on days with a county average of 32 or more,0.6854
+share of visits on days with a county average of 33 or more,0.4321
+share of visits on days with a county average of 34 or more,0.1741
+share of visits on days with a county average of 35 or more,0.0497
+share of visits on days with a county average of 36 or more,0.0105
+share of visits on days when at least one village has 31 or more,0.8956
+share of visits on days when at least one village has 32 or more,0.8409
+share of visits on days when at least one village has 33 or more,0.74
+share of visits on days when at least one village has 34 or more,0.5444
+share of visits on days when at least one village has 35 or more,0.2718
+share of visits on days when at least one village has 36 or more,0.0923

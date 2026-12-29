@@ -1,0 +1,7 @@
+visits on days with a county maximum of 35 C or more: 0.050; from 31 to 33 C: 0.382; below 34 C: 0.826
+visits per 100,000 residents and year 2018-2024: min 3.4 (新北市), max 46.3 (澎湖縣)
+old index and visits: rho = 0.01, p = 0.955; without Taipei rho = 0.18, p = 0.459
+new score and visits: rho = -0.20, p = 0.387; without Taipei rho = -0.14, p = 0.567
+hot days and visits: rho = -0.32, p = 0.164; share 65+ and visits: rho = 0.15, p = 0.527; income and visits: rho = -0.46, p = 0.040, without Taipei rho = -0.39, p = 0.096
+observed / predicted visits: min 0.35 (新北市), max 8.81 (澎湖縣); correlation of this ratio 2011-2017 with 2018-2024: rho = 0.91, p = 0.000
+this ratio and hot days: rho = -0.38, p = 0.095; and income: rho = -0.43, p = 0.056; and the old index: rho = -0.06, p = 0.806

@@ -1,0 +1,3 @@
+rank correlation of the index with share 65+ 0.82, hot days 0.56, income -0.37
+share 65+ and share 75+: r = 0.965
+highest fifth: 3 of 72 townships have fewer than 1 hot day a year, 11 fewer than 3
